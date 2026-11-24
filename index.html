@@ -1,0 +1,1840 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Laiana Spohr | Arquitetura Comercial em Novo Hamburgo</title>
+  <meta name="description" content="Arquitetura comercial e neuroarquitetura de interiores em Novo Hamburgo, Vale do Sinos e Porto Alegre. Projetos corporativos intencionais por Laiana Spohr." />
+  <meta name="keywords" content="Arquitetura Comercial Novo Hamburgo, Neuroarquitetura, Arquitetura de Interiores Vale do Sinos, Projetos Corporativos Porto Alegre, Laiana Spohr" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.laianaspohr.com.br/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Laiana Spohr | Arquitetura Comercial & Neuroarquitetura" />
+  <meta property="og:description" content="Traduzindo marcas e transformando espaços através da arquitetura comercial intencional no RS." />
+  <meta property="og:url" content="https://www.laianaspohr.com.br/" />
+  <meta property="og:image" content="https://www.laianaspohr.com.br/src/assets/images/Laiana.jpg" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Architect",
+    "name": "Laiana Spohr — Arquitetura Comercial & Neuroarquitetura",
+    "image": "https://www.laianaspohr.com.br/src/assets/images/Laiana.jpg",
+    "@id": "https://www.laianaspohr.com.br/#architect",
+    "url": "https://www.laianaspohr.com.br/",
+    "telephone": "+5551998764900",
+    "email": "laianaspohr@gmail.com",
+    "priceRange": "$$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Bento Gonçalves, 2000 - Centro",
+      "addressLocality": "Novo Hamburgo",
+      "addressRegion": "RS",
+      "postalCode": "93510-001",
+      "addressCountry": "BR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -29.6842,
+      "longitude": -51.1306
+    },
+    "areaServed": [
+      "Novo Hamburgo",
+      "Vale do Sinos",
+      "Porto Alegre",
+      "São Leopoldo",
+      "Campo Bom"
+    ],
+    "knowsAbout": [
+      "Arquitetura Comercial",
+      "Neuroarquitetura",
+      "Design de Interiores Corporativo",
+      "Arquitetura Residencial de Alto Padrão"
+    ],
+    "sameAs": [
+      "https://www.instagram.com/laianaspohr/",
+      "https://www.facebook.com/laiana.spohr"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* ==========================================================================*
+       1. RESET & ESTILOS BASE
+       ========================================================================== */
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: #f7f3ef;
+      color: #333333;
+      font-family: 'Montserrat', sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    section {
+      width: 100%;
+      position: relative;
+      /* Define altura proporcional à tela, mas permite crescer se o conteúdo for maior */
+      min-height: 100vh;
+      /* Dá espaço nas bordas superior e inferior para não colidir com o menu ou a próxima seção */
+      padding: 100px 2rem 60px 2rem;
+      box-sizing: border-box;
+      /* Garante o empilhamento correto na página */
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* ==========================================================================*
+       2. NAVBAR RESPONSIVA
+       ========================================================================== */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 2rem;
+      z-index: 1000;
+      background-color: transparent;
+      transition: background-color 0.4s ease, box-shadow 0.4s ease, height 0.3s ease;
+    }
+
+    .navbar.scrolled {
+      background-color: rgba(0, 0, 0, 0.92);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      height: 90px;
+    }
+
+    .navbar-logo {
+      z-index: 1002;
+      display: flex;
+      align-items: center;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.2rem;
+      letter-spacing: 1px;
+    }
+
+    .navbar-logo span {
+      border: 1px solid #ffffff;
+      padding: 6px 12px;
+      transition: all 0.3s ease;
+    }
+
+    .navbar-menu-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .navbar-nav {
+      display: flex;
+      list-style: none;
+      gap: 2rem;
+    }
+
+    .navbar-nav a {
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: 500;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      transition: color 0.3s ease;
+      position: relative;
+    }
+
+    .navbar-nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background-color: #d6b38f;
+      transition: width 0.3s ease;
+    }
+
+    .navbar-nav a:hover::after {
+      width: 100%;
+    }
+
+    .navbar-btn {
+      background-color: #d6b38f;
+      color: #ffffff;
+      padding: 10px 22px;
+      border-radius: 30px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 0.85rem;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      display: inline-block;
+    }
+
+    .navbar-btn:hover {
+      background-color: #b89069;
+      transform: translateY(-2px);
+    }
+
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 30px;
+      height: 21px;
+      cursor: pointer;
+      z-index: 1002;
+    }
+
+    .menu-toggle span {
+      display: block;
+      height: 3px;
+      width: 100%;
+      background-color: #ffffff;
+      border-radius: 3px;
+      transition: all 0.3s ease;
+    }
+
+    .menu-toggle.active span:nth-child(1) {
+      transform: translateY(9px) rotate(45deg);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+      transform: translateY(-9px) rotate(-45deg);
+    }
+
+    /* ==========================================================================*
+       3. HERO SECTION
+       ========================================================================== */
+    .hero-header {
+      min-height: 100vh;
+      background: url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1400&auto=format&fit=crop') center/cover no-repeat fixed;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 100px 1.5rem 60px;
+    }
+
+    .hero-header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55);
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 900px;
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: #ffffff;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.2rem, 5vw + 1rem, 4.2rem);
+      line-height: 1.15;
+      margin-bottom: 1.5rem;
+      letter-spacing: 1px;
+      font-weight: 600;
+    }
+
+    .hero p {
+      max-width: 750px;
+      font-size: clamp(1rem, 1.8vw, 1.35rem);
+      font-weight: 300;
+      margin-bottom: 2.5rem;
+      opacity: 0.95;
+    }
+
+    .btn-hero {
+      display: flex;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 32px;
+      background-color: #d6b38f;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    .btn:hover {
+      background-color: #b89069;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border: 2px solid #ffffff;
+      color: #ffffff;
+    }
+
+    .btn-outline:hover {
+      background-color: #ffffff;
+      color: #333333;
+    }
+
+    /* ==========================================================================*
+       4. SEÇÃO SOBRE
+       ========================================================================== */
+    .about-section {
+      padding: 100px 0;
+      width: 100%;
+      background-color: #f7f3ef;
+    }
+
+    .about-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4rem;
+    }
+
+    .about-image-container {
+      flex: 0 0 380px;
+      max-width: 420px;
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    }
+
+    .about-image {
+      width: 100%;
+      height: 100%;
+      max-height: 520px;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .about-image-container:hover .about-image {
+      transform: scale(1.03);
+    }
+
+    .about-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .about-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 3vw, 3rem);
+      font-weight: 500;
+      line-height: 1.25;
+      color: #2b2b2b;
+      margin-bottom: 1.2rem;
+    }
+
+    .about-subtitle {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #8c6849;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .about-text {
+      font-size: 0.95rem;
+      line-height: 1.8;
+      color: #555555;
+      font-weight: 400;
+      margin-bottom: 2.5rem;
+      max-width: 700px;
+    }
+
+    .about-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(140, 104, 73, 0.2);
+    }
+
+    .stat-item { text-align: left; }
+    .stat-label-top { font-size: 0.8rem; color: #777777; font-weight: 500; margin-bottom: 2px; text-transform: uppercase; }
+    .stat-number { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 2.5vw, 2.5rem); font-weight: 600; color: #8c6849; line-height: 1.1; margin-bottom: 4px; }
+    .stat-description { font-size: 0.8rem; line-height: 1.4; color: #666666; }
+
+    /* ==========================================================================*
+       5. SEÇÃO PROJETOS (CARROSSEL)
+       ========================================================================== */
+    .projects-section {
+      width: 100%;
+      background-color: #d6b38f;
+      padding: 100px 0;
+    }
+
+    .projects-header { text-align: center; margin-bottom: 4rem; }
+
+    .projects-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.2rem, 3.5vw, 3.5rem);
+      color: #ffffff;
+      font-weight: 600;
+      margin-bottom: 0.8rem;
+    }
+
+    .projects-subtitle {
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.9);
+      font-weight: 400;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .projects-carousel {
+      width: 100%;
+      overflow: hidden;
+      padding: 2px;
+    }
+
+    .projects-track {
+      display: flex;
+      gap: 1.8rem;
+      width: 100%;
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .project-card {
+      position: relative;
+      flex: 0 0 calc((100% - 5.4rem) / 4);
+      min-width: 0;
+      border-radius: 16px;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      height: 440px;
+      background-color: #222;
+    }
+
+    .projects-nav {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .projects-nav button {
+      width: 42px;
+      height: 42px;
+      border: 1px solid rgba(255,255,255,.75);
+      border-radius: 50%;
+      color: #fff;
+      background: transparent;
+      cursor: pointer;
+      font-size: 1.1rem;
+      transition: background .25s ease, color .25s ease;
+    }
+
+    .projects-nav button:hover,
+    .projects-nav button:focus-visible {
+      background: #fff;
+      color: #8c6849;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .projects-track { transition: none; }
+    }
+        .project-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    .project-card:hover img {
+      transform: scale(1.08);
+    }
+
+    .project-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.2) 60%, rgba(0, 0, 0, 0) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 2rem 1.5rem;
+      color: #ffffff;
+    }
+
+    .project-tag {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #d6b38f;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    .project-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 500;
+      line-height: 1.2;
+    }
+
+    /* ==========================================================================*
+       6. MODAL & CARROSSEL
+       ========================================================================== */
+
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.9);
+      z-index: 2000;
+      justify-content: center;
+      align-items: center;
+      padding: 1.5rem;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .modal.active {
+      display: flex;
+      opacity: 1;
+    }
+
+    .modal-content {
+      background-color: #f7f3ef;
+      width: fit-content;
+      max-width: 90vw;
+      border-radius: 16px;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      max-height: 90vh;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      font-size: 1.8rem;
+      color: #333;
+      cursor: pointer;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.85);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .close-btn:hover {
+      background: #ffffff;
+      transform: scale(1.1);
+    }
+
+    .carousel-container {
+      position: relative;
+      width: 100%;
+      max-height: 70vh;
+      background-color: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .carousel-slide {
+      width: 100%;
+      height: 100%;
+      display: none;
+      position: relative;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .carousel-slide.active {
+      display: flex;
+    }
+
+    .carousel-slide img {
+      width: auto;
+      height: auto;
+      max-width: 90vw;
+      max-height: 70vh;
+      object-fit: contain;
+    }
+
+    .image-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      -webkit-backdrop-filter: blur(5px);
+      backdrop-filter: blur(5px);
+      color: #ffffff;
+      padding: 12px 20px;
+      font-size: 0.85rem;
+      font-weight: 300;
+    }
+
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0, 0, 0, 0.5);
+      color: white;
+      border: none;
+      font-size: 1.2rem;
+      width: 44px;
+      height: 44px;
+      cursor: pointer;
+      border-radius: 50%;
+      z-index: 5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.3s ease;
+    }
+
+    .carousel-btn:hover {
+      background: rgba(0, 0, 0, 0.85);
+    }
+
+    .carousel-btn.prev {
+      left: 15px;
+    }
+
+    .carousel-btn.next {
+      right: 15px;
+    }
+
+    .modal-body {
+      padding: 1.5rem 2rem;
+      overflow-y: auto;
+      text-align: left;
+      width: 100%;
+    }
+
+    .modal-category {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      color: #8c6849;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    .modal-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      color: #222;
+      margin-bottom: 0.5rem;
+    }
+
+    .modal-description {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    /* ==========================================================================*
+       7. RODAPÉ, MAPA & CONTATO
+       ========================================================================== */
+
+    .footer-section {
+      width: 100%;
+      background-color: #1e1e1e;
+      color: #ffffff;
+      padding: 90px 0 50px;
+    }
+
+    .contact-header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+
+    .contact-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.2rem, 3.5vw, 3.2rem);
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 1rem;
+    }
+
+    .contact-description {
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: #aaaaaa;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .footer-content {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .contact-channels {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 2rem;
+    }
+
+    .channel-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.2rem;
+    }
+
+    .icon-box {
+      width: 50px;
+      height: 50px;
+      background-color: #d6b38f;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .channel-info h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .channel-info a {
+      font-size: 0.95rem;
+      color: #d6b38f;
+      text-decoration: none;
+      font-weight: 500;
+      word-break: break-all;
+      transition: color 0.2s ease;
+    }
+
+    .channel-info a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    .channel-info p.subtext {
+      font-size: 0.8rem;
+      color: #888888;
+      margin-top: 4px;
+    }
+
+    .location-wrapper {
+      margin-top: 3.5rem;
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 2rem;
+      background: rgba(255, 255, 255, 0.03);
+      padding: 2rem;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .address-box h3 {
+      font-size: 1.1rem;
+      color: #d6b38f;
+      margin-bottom: 0.8rem;
+    }
+
+    .address-box p {
+      font-size: 0.9rem;
+      color: #cccccc;
+      line-height: 1.6;
+    }
+
+    .map-box iframe {
+      width: 100%;
+      height: 200px;
+      border: 0;
+      border-radius: 12px;
+    }
+
+    .social-section {
+      text-align: left;
+    }
+
+    .social-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 1.5rem;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .social-btn {
+      width: 46px;
+      height: 46px;
+      background-color: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-size: 1.2rem;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .social-btn:hover {
+      transform: translateY(-3px);
+      background-color: #d6b38f;
+      border-color: #d6b38f;
+    }
+
+    .footer-bottom {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      text-align: center;
+      font-size: 0.8rem;
+      color: #777777;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25d366;
+      color: #ffffff;
+      border-radius: 50%;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 34px;
+      transition: all 0.3s ease;
+      animation: bounce 2s infinite;
+    }
+
+    .whatsapp-float:hover {
+      background-color: #20ba5a;
+      transform: scale(1.1);
+      animation-play-state: paused;
+    }
+
+    .whatsapp-tooltip {
+      position: absolute;
+      right: 72px;
+      background-color: #222222;
+      color: #ffffff;
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      white-space: nowrap;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .whatsapp-float:hover .whatsapp-tooltip {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+      40% { transform: translateY(-7px); }
+      60% { transform: translateY(-2px); }
+    }
+
+    /* ==========================================================================*
+       8. RESPONSIVIDADE
+       ========================================================================== */
+
+    @media screen and (max-width: 767px) {
+      .menu-toggle {
+        display: flex;
+      }
+
+      .navbar-menu-wrapper {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        max-width: 300px;
+        height: 100vh;
+        background-color: rgba(15, 15, 15, 0.98);
+        -webkit-backdrop-filter: blur(10px);
+        backdrop-filter: blur(10px);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2.5rem;
+        transition: right 0.4s ease;
+      }
+
+      .navbar-menu-wrapper.active {
+        right: 0;
+      }
+
+      .navbar-nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.8rem;
+      }
+
+      .about-container {
+        flex-direction: column;
+        gap: 2.5rem;
+      }
+
+      .about-image-container {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .about-stats {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .project-card {
+        flex-basis: 100%;
+        height: 380px;
+      }
+
+      .footer-content {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+
+      .location-wrapper {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media screen and (min-width: 768px) and (max-width: 1199px) {
+      .project-card {
+        flex-basis: calc((100% - 1.8rem) / 2);
+      }
+
+      .about-container {
+        flex-direction: column;
+      }
+
+      .footer-content {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    </style>
+</head>
+
+<body>
+
+  <a href="https://wa.me/5551998764900?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consultoria%20de%20arquitetura."
+     class="whatsapp-float"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Falar pelo WhatsApp com Laiana Spohr">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">Fale com a equipe</span>
+  </a>
+
+  <nav class="navbar" aria-label="Navegação Principal">
+    <a href="#" class="navbar-logo">
+      <span>LAIANA SPOHR</span>
+    </a>
+
+    <div class="menu-toggle" id="mobile-menu" aria-label="Abrir Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="navbar-menu-wrapper" id="nav-wrapper">
+      <ul class="navbar-nav">
+        <li><a href="#quem-somos">QUEM SOMOS</a></li>
+        <li><a href="#projetos">PROJETOS</a></li>
+        <li><a href="#contato">CONTATO</a></li>
+      </ul>
+      <a href="https://wa.me/5551998764900" target="_blank" rel="noopener noreferrer" class="navbar-btn">Fale Conosco</a>
+    </div>
+  </nav>
+
+  <header class="hero-header">
+    <div class="hero">
+      <h1>Arquitetura Comercial e Neuroarquitetura em Novo Hamburgo</h1>
+      <p>Traduzindo a essência de marcas e transformando ambientes em experiências intencionais e lucrativas no Vale do Sinos e Porto Alegre.</p>
+      <div class="btn-hero">
+        <a href="#contato" class="btn">Solicitar Consultoria</a>
+        <a href="#projetos" class="btn btn-outline">Explorar Projetos</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="about-section" id="quem-somos">
+      <div class="container">
+        <div class="about-container">
+
+          <div class="about-image-container">
+            <img src="./src/assets/images/Laiana.jpg"
+                 alt="Arquiteta Laiana Spohr especializada em projetos comerciais e neuroarquitetura"
+                 class="about-image"
+                 loading="lazy"
+                 decoding="async">
+          </div>
+
+          <article class="about-content">
+            <h2 class="about-title">Cada espaço tem o poder de traduzir a identidade da sua marca</h2>
+            <p class="about-subtitle">Arquiteta e Urbanista Laiana Spohr</p>
+            <p class="about-text">
+              Com mais de 10 anos de atuação, unindo o design de interiores à <strong>neurociência aplicada à arquitetura</strong> para criar ambientes comerciais e residenciais estratégicos. Projetos voltados para otimização de fluxo, bem-estar e posicionamento de mercado em Novo Hamburgo e Região Metropolitana.
+            </p>
+
+            <div class="about-stats">
+              <div class="stat-item">
+                <p class="stat-label-top">Mais de</p>
+                <p class="stat-number">10 anos</p>
+                <p class="stat-description">de expertise em arquitetura corporativa</p>
+              </div>
+
+              <div class="stat-item">
+                <p class="stat-label-top">Mais de</p>
+                <p class="stat-number">90 projetos</p>
+                <p class="stat-description">comerciais e residenciais entregues</p>
+              </div>
+
+              <div class="stat-item">
+                <p class="stat-label-top">Profissional</p>
+                <p class="stat-number">Mostra Glass</p>
+                <p class="stat-description">Destaque na Edição 2024</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section" id="projetos">
+      <div class="container">
+        <div class="projects-header">
+          <h2 class="projects-title">Portfólio de Projetos</h2>
+          <p class="projects-subtitle">Ambientes intencionais desenvolvidos com foco em posicionamento, funcionalidade e estética.</p>
+        </div>
+
+        <div class="projects-carousel" aria-label="Carrossel de projetos">
+          <div class="projects-track" id="projectsTrack"></div>
+        </div>
+
+        <div class="projects-nav" aria-label="Controles do portfólio">
+          <button type="button" id="projectsPrev" aria-label="Projeto anterior">&#10094;</button>
+          <button type="button" id="projectsNext" aria-label="Próximo projeto">&#10095;</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog">
+    <div class="modal-content">
+      <button class="close-btn" onclick="closeModal()" aria-label="Fechar Janela">&times;</button>
+
+      <div class="carousel-container">
+        <div id="slidesContainer"></div>
+        <button class="carousel-btn prev" onclick="changeSlide(-1)" aria-label="Imagem Anterior">&#10094;</button>
+        <button class="carousel-btn next" onclick="changeSlide(1)" aria-label="Próxima Imagem">&#10095;</button>
+      </div>
+
+      <div class="modal-body">
+        <span class="modal-category" id="modalCategory">Categoria</span>
+        <h3 class="modal-title" id="modalTitle">Título do Projeto</h3>
+        <p class="modal-description" id="modalDescription">Descrição do projeto...</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer-section" id="contato">
+    <div class="container">
+      <div class="contact-header">
+        <h2 class="contact-title">Solicite uma Consultoria em Arquitetura</h2>
+        <p class="contact-description">
+          Atendimento presencial em Novo Hamburgo, Vale do Sinos e Grande Porto Alegre, além de consultorias online para todo o Brasil.
+        </p>
+      </div>
+
+      <div class="footer-content">
+        <div class="contact-channels">
+          <div class="channel-item">
+            <div class="icon-box"><i class="fa-brands fa-whatsapp"></i></div>
+            <div class="channel-info">
+              <h3>WhatsApp</h3>
+              <a href="https://wa.me/5551998764900" target="_blank" rel="noopener noreferrer">+55 51 99876-4900</a>
+              <p class="subtext">Fale com a equipe para prazos e agendamentos</p>
+            </div>
+          </div>
+
+          <div class="channel-item">
+            <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+            <div class="channel-info">
+              <h3>Atendimento Telefônico</h3>
+              <a href="tel:+5551998764900">+55 51 99876-4900</a>
+              <p class="subtext">Dúvidas sobre projetos em andamento e consultorias</p>
+            </div>
+          </div>
+
+          <div class="channel-item">
+            <div class="icon-box"><i class="fa-regular fa-envelope"></i></div>
+            <div class="channel-info">
+              <h3>E-mail Oficial</h3>
+              <a href="mailto:laianaspohr@gmail.com">laianaspohr@gmail.com</a>
+              <p class="subtext">Envio de plantas, orçamentos e parcerias corporativas</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-section">
+          <h3 class="social-title">Acompanhe nossos Projetos</h3>
+          <div class="social-icons">
+            <a href="https://www.instagram.com/laianaspohr/" class="social-btn" title="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/laiana.spohr" class="social-btn" title="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://wa.me/5551998764900" target="_blank" rel="noopener noreferrer" class="social-btn" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="location-wrapper">
+        <div class="address-box">
+          <h3>Escritório de Arquitetura</h3>
+          <p>
+            <strong>Laiana Spohr Arquitetura</strong><br>
+            Rua Novo Hamburgo, 250 - Rincão<br>
+            Estancia Velha - RS, 93609-0030<br>
+            Atendimento com agendamento prévio.
+          </p>
+        </div>
+
+        <div class="map-box">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d13867.370319065754!2d-51.1565976!3d-29.6663421!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9519449d5db0d505%3A0x7299c0e4398d4cc!2sRinc%C3%A3o%20dos%20Ilh%C3%A9us%2C%20Est%C3%A2ncia%20Velha%20-%20RS!5e0!3m2!1spt-BR!2sbr!4v1787946990060!5m2!1spt-BR!2sbr"
+            title="Mapa de localização do escritório Laiana Spohr em Novo Hamburgo"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin">
+          </iframe>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; Laiana Spohr — Arquitetura de Interiores & Neuroarquitetura Comercial. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+    <script>
+    // 1. Menu Mobile Toggle
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navWrapper = document.getElementById('nav-wrapper');
+
+    mobileMenu.addEventListener('click', () => {
+      mobileMenu.classList.toggle('active');
+      navWrapper.classList.toggle('active');
+    });
+
+    document.querySelectorAll('.navbar-nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('active');
+        navWrapper.classList.remove('active');
+      });
+    });
+
+    // 2. Navbar Efeito Scroll
+    const navbar = document.querySelector('.navbar');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // 3. Base de Dados dos Projetos
+    const projectsData = [
+      {
+        category: "Comercial",
+        title: "Rocha Moraes Advocacia",
+        description: "Projeto de arquitetura corporativa para escritório de advocacia em São Leopoldo, com ambientes integrados, iluminação natural e espaços de convivência",
+        images: [
+          {
+            url: "./src/assets/images/rocha-moraes-sala-do-advogado.jpg",
+            caption: "Sala do advogado com mesa marmorizada, cadeira executiva preta, estantes iluminadas, painel com logotipo dourado e amplas janelas.",
+            alt: "Sala de advogado na Rocha e Moraes Advocacia em São Leopoldo com mesa marmorizada, estantes iluminadas e amplas janelas"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-sala-advogado-mesa-principal.jpg",
+            caption: "Sala principal do advogado com mesa marmorizada, cadeiras executivas pretas, estantes de madeira iluminadas e painel com logotipo dourado.",
+            alt: "Sala principal de advogado na Rocha e Moraes Advocacia no Vale dos Sinos com mesa marmorizada, cadeiras executivas pretas e estantes iluminadas"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-sala-advogado-estante-livros.jpg",
+            caption: "Detalhe da estante em madeira com iluminação embutida ao lado do painel marmorizado com o logotipo Rocha & Moraes Advocacia.",
+            alt: "Estante de livros em madeira iluminada ao lado do logotipo Rocha & Moraes Advocacia em escritório de advocacia em SL"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-sala-advogado-vista-panoramica.jpg",
+            caption: "Vista ampla da sala do advogado com grandes janelas, iluminação natural, portas de madeira de correr e painel marmorizado.",
+            alt: "Vista panorâmica da sala do advogado no escritório Rocha e Moraes Advocacia em São Leopoldo RS com portas de madeira e iluminação natural"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-sala-advogado-vista-sao-leo.jpg",
+            caption: "Perspectiva da sala do advogado com passagem aberta para a sala ao lado, vista urbana de São Leopoldo.",
+            alt: "Sala do advogado na Rocha e Moraes Advocacia com vista urbana de São Leopoldo e passagem integrada em madeira"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-sala-advogado-espaco-cafe.jpg",
+            caption: "Cantinho do café e estante em marcenaria amadeirada com prateleiras iluminadas por LED, espelho e televisão integrada.",
+            alt: "Espaço do café na sala do advogado do escritório Rocha e Moraes Advocacia no Vale dos Sinos com marcenaria amadeirada e LED"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-sala-advogado-espaco-cafe-com-arquiteta-laiana.jpg",
+            caption: "Espaço do café e painéis amadeirados com portas mimetizadas.",
+            alt: "Arquiteta Laiana no espaço do café do escritório Rocha e Moraes Advocacia em São Leopoldo com painéis amadeirados e portas mimetizadas"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-sala-advogado-lavabo.jpg",
+            caption: "Banheiro privativo com parede azul, gabinete amadeirado, bancada marmorizada clara, espelho com moldura iluminada e box de vidro.",
+            alt: "Lavabo privativo da sala do advogado na Rocha e Moraes Advocacia em SL com parede azul, marcenaria amadeirada e espelho iluminado"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-sala-reuniao-integracao-entre-sala-advogado.jpg",
+            caption: "Integração visual por vão revestido em madeira entre ambientes corporativos e a sala do advogado com janelas amplas.",
+            alt: "Integração em madeira entre a sala de reunião e a sala do advogado na Rocha e Moraes Advocacia no Vale dos Sinos RS"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-sala-reuniao-integracao-entre-salas.jpg",
+            caption: "Sala de reunião com mesa escura, cadeiras teladas, persiana horizontal, pendente linear e integração com a sala ao lado.",
+            alt: "Sala de reunião do escritório de advocacia Rocha e Moraes em São Leopoldo com mesa escura, cadeiras teladas e persiana"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-sala-reuniao-integracao-entre-salas-arquiteta-laiana.jpg",
+            caption: "Divisória envidraçada com persiana retrátil entre sala de reunião e ambiente de trabalho.",
+            alt: "Arquiteta Laiana na sala de reunião da Rocha e Moraes Advocacia em São Leopoldo junto à divisória de vidro com persiana"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-sala-reuniao-integracao-entre-salas-colaboradores.jpg",
+            caption: "Porta mimetizada em painel amadeirado, parede marmorizada e fechamento em vidro integrando ambientes do escritório.",
+            alt: "Porta mimetizada em madeira e divisória de vidro integrando salas na Rocha e Moraes Advocacia no Vale dos Sinos"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-sala-reuniao-integracao-entre-salas-colaboradores-arquiteta-laiana.jpg",
+            caption: "Sala de reunião com mesa alongada escura, pendentes lineares, divisória de vidro.",
+            alt: "Sala de reunião integrada ao espaço de trabalho na Rocha e Moraes Advocacia em SL com mesa escura e pendentes lineares"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-sala-colaboradores-arquiteta-laiana.jpg",
+            caption: "Área de trabalho com mesas de madeira e pés pretos, armários superiores com iluminação embutida.",
+            alt: "Sala de colaboradores e advogados na Rocha e Moraes Advocacia em São Leopoldo com mesas de madeira e armários iluminados"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-sala-colaboradores-mesas-trabalho.jpg",
+            caption: "Espaço de trabalho com duas mesas de madeira e pés metálicos pretos, marcenaria iluminada e quadro decorativo.",
+            alt: "Estações de trabalho para advogados no escritório Rocha e Moraes Advocacia no Vale dos Sinos com mesas de madeira e quadro decorativo"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-sala-colaboradores-mesas-trabalho-quadro-decorativo.jpg",
+            caption: "Vista frontal das estações de trabalho em madeira com iluminação linear no teto, nichos iluminados e quadro emoldurado.",
+            alt: "Mesas de trabalho em madeira e quadro decorativo no escritório de advocacia Rocha e Moraes em São Leopoldo RS"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-sala-colaboradores-mesas-trabalho-iluminacao-led.jpg",
+            caption: "Detalhe da estação de trabalho com cadeira preta, armários superiores em madeira e iluminação de LED embutida.",
+            alt: "Estação de trabalho com cadeira preta e iluminação LED embutida na Rocha e Moraes Advocacia em SL"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-cozinha-completa.jpg",
+            caption: "Copa e cozinha corporativa com armários claros, painel amadeirado e bancada em pedra verde com iluminação embutida em São Leopoldo.",
+            alt: "Cozinha corporativa do escritório Rocha e Moraes Advocacia em São Leopoldo com bancada em pedra verde e armários claros"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-cozinha-completa-iluminacao-led.jpg",
+            caption: "Vista lateral da bancada em pedra verde, forno embutido, cooktop, depurador e iluminação de LED sob os armários.",
+            alt: "Copa com bancada em pedra verde e iluminação LED no escritório de advocacia Rocha e Moraes no Vale dos Sinos"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-cozinha-completa-bancada-marmore-verde.jpg",
+            caption: "Detalhe da bancada em pedra verde com cuba em inox e portas de armário com puxadores discretos.",
+            alt: "Detalhe da bancada em pedra verde com cuba inox na copa da Rocha e Moraes Advocacia em São Leopoldo"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-cozinha-completa-banco-mesa.jpg",
+            caption: "Área de refeições integrada à cozinha com banco estofado, mesa de madeira, parede amadeirada e fita de LED no teto.",
+            alt: "Área de refeições com banco estofado e mesa de madeira no escritório Rocha e Moraes Advocacia em SL"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-cozinha-completa-iluminacao-led-cafeteira.jpg",
+            caption: "Detalhe da bancada com cafeteira, micro-ondas embutido, cooktop e revestimento verde com iluminação embutida.",
+            alt: "Bancada com cafeteira, micro-ondas embutido e pedra verde iluminada na Rocha e Moraes Advocacia no Vale dos Sinos RS"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-lavabo.jpg",
+            caption: "Lavabo com parede de padronagem geométrica azul, cuba esculpida suspensa, painel amadeirado e arandela iluminada.",
+            alt: "Lavabo do escritório de advocacia Rocha e Moraes em São Leopoldo com parede geométrica azul, cuba esculpida e madeira"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-lavabo-cuba-esculpida-marmore.jpg",
+            caption: "Detalhe da cuba esculpida suspensa com veios escuros sobre parede geométrica azul e painel de madeira.",
+            alt: "Cuba esculpida suspensa sobre revestimento geométrico azul no lavabo da Rocha e Moraes Advocacia no Vale dos Sinos"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-lavabo-iluminacao-led.jpg",
+            caption: "Detalhe de iluminação decorativa com arandela vertical dourada instalada sobre painel de madeira no lavabo.",
+            alt: "Arandela dourada iluminada sobre painel de madeira no lavabo da Rocha e Moraes Advocacia em SL"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-divisorias-ambiente-mdf.jpg",
+            caption: "Divisórias verticais em painel amadeirado e revestimento marmorizado com frisos iluminados integrando áreas de trabalho no Vale do Sinos.",
+            alt: "Divisórias em madeira e pedra marmorizada iluminada no escritório Rocha e Moraes Advocacia no Vale dos Sinos"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-recepcao.jpg",
+            caption: "Recepção com balcão marmorizado, painel em madeira e pedra com perfis de LED no teto e ampla janela de vidro em São Leopoldo.",
+            alt: "Recepção do escritório de advocacia Rocha e Moraes em São Leopoldo com balcão marmorizado, painel amadeirado e janela panorâmica"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-recepcao-iluminacao-natural.jpg",
+            caption: "Área de recepção e circulação banhada por iluminação natural através de grandes esquadrias de vidro e revestimentos em madeira.",
+            alt: "Recepção com iluminação natural e revestimento em madeira na Rocha e Moraes Advocacia em São Leopoldo RS"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-hall-entrada-logotipo.jpg",
+            caption: "Hall de entrada com logotipo dourado Rocha & Moraes Advocacia sobre parede marmorizada, teto azul escuro e spots em São Leopoldo.",
+            alt: "Hall de entrada com logotipo dourado Rocha e Moraes Advocacia em São Leopoldo sobre parede marmorizada e teto azul"
+          },
+          {
+            url: "./src/assets/images/rocha-moraes-hall-entrada-iluminacao-espelho.jpg",
+            caption: "Corredor e hall de entrada com parede marmorizada, espelho lateral, teto azul escuro e piso claro.",
+            alt: "Hall de entrada com espelho lateral e parede marmorizada no escritório de advocacia Rocha e Moraes no Vale dos Sinos"
+          }
+        ]
+      },
+
+      {
+        category: "Comercial",
+        title: "Frida Brownie",
+        description: "Projeto de fachada e interiores para cafeteria em Novo Hamburgo. Arquitetura gastronômica que traduz a marca da Frida Brownie.",
+        images: [
+          {
+            url: "./src/assets/images/frida-brownie-fachada.jpg",
+            caption: "Fachada comercial da cafeteria Frida Brownie com pintura amarela, esquadrias azuis e letreiro destacado em Novo Hamburgo.",
+            alt: "Fachada de cafeteria comercial com paredes amarelas, janelas azuis e letreiro corporativo em projeto de arquitetura em Novo Hamburgo no Vale do Sinos"
+          },
+          {
+            url: "./src/assets/images/frida-brownie-fachada-letreiro.jpg",
+            caption: "Detalhe da entrada principal com porta de madeira trabalhada em azul e placa identificativa da Frida Brownie.",
+            alt: "Detalhe de entrada com porta azul estilizada e letreiro suspenso em projeto de arquitetura comercial em NH"
+          },
+          {
+            url: "./src/assets/images/frida-brownie-salao-mesas-cadeiras.jpg",
+            caption: "Salão de atendimento interno com mesas e cadeiras para clientes em ambiente integrado.",
+            alt: "Salão principal de cafeteria com mesas e cadeiras para público em projeto de arquitetura de interiores no RS"
+          },
+          {
+            url: "./src/assets/images/frida-brownie-salao-espelho-cadeiras-arco-floral.jpg",
+            caption: "Área interna do salão decorada com espelho, cadeiras de design e arranjo floral aéreo.",
+            alt: "Ambiente interno com espelho decorativo, cadeiras estofadas e arranjo floral suspenso em cafeteria"
+          },
+          {
+            url: "./src/assets/images/frida-brownie-salao-espelho-cadeiras-arco-floral-mesas.jpg",
+            caption: "Visão ampla do salão de atendimento com disposição de mesas, cadeiras e elementos decorativos florais.",
+            alt: "Layout do salão de cafeteria com mesas, cadeiras e decoração floral no teto"
+          },
+          {
+            url: "./src/assets/images/frida-brownie-salao-porta-mdf-banco.jpg",
+            caption: "Detalhe de marcenaria em MDF e banco integrado próximo à porta de acesso interna.",
+            alt: "Detalhe de marcenaria interna com painel em MDF e assento em projeto de arquitetura comercial"
+          },
+          {
+            url: "./src/assets/images/frida-brownie-balcao-atendimento-completo.jpg",
+            caption: "Balcão de atendimento e expositores refrigerados completos da cafeteria Frida Brownie.",
+            alt: "Balcão de atendimento completo com vitrines refrigeradas e expositores de doces em cafeteria"
+          },
+          {
+            url: "./src/assets/images/frida-brownie-balcao-caixa.jpg",
+            caption: "Área do caixa com computador e suporte de estante em metalon integrado ao balcão.",
+            alt: "Estação de caixa com balcão amadeirado e estrutura metálica decorativa em cafeteria"
+          },
+          {
+            url: "./src/assets/images/frida-brownie-balcao-caixa-arranjo-floral.jpg",
+            caption: "Detalhe do balcão de atendimento com arranjos florais suspensos e iluminação pendente.",
+            alt: "Balcão de atendimento com arranjo floral decorativo e iluminação pendente em projeto comercial"
+          },
+          {
+            url: "./src/assets/images/frida-brownie-balcao-iluminacao-detalhe-floral.jpg",
+            caption: "Close na iluminação pendente e nos arranjos de flores secas suspensos sobre o balcão.",
+            alt: "Detalhe de iluminação com lâmpadas pendentes e arranjos florais aéreos em cafeteria"
+          },
+          {
+            url: "./src/assets/images/frida-brownie-estante-metalon-mdf.jpg",
+            caption: "Estante em estrutura de metalon dourado com prateleiras em MDF e louças expostas.",
+            alt: "Estante decorativa com estrutura metálica e prateleiras para louças e embalagens"
+          },
+          {
+            url: "./src/assets/images/frida-brownie-iluminacao-pendente.jpg",
+            caption: "Iluminação com lâmpadas pendentes em destaque diante da janela com venezianas azuis.",
+            alt: "Lâmpadas pendentes decorativas posicionadas junto à janela em projeto de interiores"
+          },
+          {
+            url: "./src/assets/images/frida-brownie-lavabo-papel-parede-florido.jpg",
+            caption: "Projeto do lavabo com aplicação de papel de parede estampado com motivos florais.",
+            alt: "Lavabo decorado com papel de parede floral e acabamentos refinados em projeto comercial"
+          }
+        ]
+      },
+
+      {
+        category: "Corporativo",
+        title: "Mostra Glass 2024",
+        description: "Projeto de arquitetura corporativa em ambiente de 125m² na Mostra Glass em Novo Hamburgo. Espaço une conforto acústico e neurociência para ambientes de trabalho.",
+        images: [
+          {
+            url: "./src/assets/images/mostra-glass-fachada.jpg",
+            caption: "Fachada verde com platibanda clara, paisagismo com pedras, escada em degraus escuros, vegetação e placa da Mostra Glass em Novo Hamburgo.",
+            alt: "Fachada de arquitetura corporativa em Novo Hamburgo com parede verde, escada em degraus escuros, pedras e paisagismo"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-recepcao.jpg",
+            caption: "Recepção com balcão iluminado curvo e acabamento amadeirado, iluminação linear ondulada no teto, cortina translúcida, sofá claro e plantas em vasos.",
+            alt: "Recepção corporativa no Vale dos Sinos com balcão iluminado, iluminação ondulada no teto, sofá claro e plantas naturais"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-recepcao-espelho.png",
+            caption: "Área de espera com sofá curvo claro, espelho amplo, luminárias de tronco com cúpulas escuras, mesinhas laterais, piso amadeirado e vasos com plantas.",
+            alt: "Área de recepção com sofá curvo claro, espelho amplo, luminárias com tronco e vasos de plantas em NH"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking.jpg",
+            caption: "Espaço de coworking com mesa orgânica de madeira, cadeiras ergonômicas, forro acústico com luminárias circulares, nichos iluminados e plantas.",
+            alt: "Espaço de coworking corporativo em Novo Hamburgo com mesa orgânica de madeira, cadeiras pretas, forro acústico e iluminação circular"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-mesa-cadeiras.jpg",
+            caption: "Conjunto de mesa orgânica em madeira com base cilíndrica, cadeiras teladas ergonômicas, piso acarpetado e janelas com vista para vegetação.",
+            alt: "Mesa orgânica de madeira e cadeiras ergonômicas em espaço de coworking com conforto acústico em Novo Hamburgo"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-iluminacao-natural.jpg",
+            caption: "Integração entre iluminação natural pelas janelas verticais, cantinho do café com poltrona terracota e estação de trabalho compartilhada.",
+            alt: "Escritório corporativo com iluminação natural, poltrona terracota, aparador de pedra e mesa orgânica no Vale dos Sinos"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-forro-acustico.jpg",
+            caption: "Detalhe do forro acústico perfurado combinado com nuvens acústicas circulares e luminárias pendentes em anel sobre a área de trabalho.",
+            alt: "Forro acústico perfurado e nuvens acústicas circulares com pendentes em anel em projeto de neuroarquitetura em NH"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-escritorio-biofilico.jpg",
+            caption: "Ambiente de trabalho com design biofílico, mesa orgânica com floreira central, plantas naturais, teto acústico e luminárias pendentes circulares.",
+            alt: "Escritório biofílico de neuroarquitetura no Vale dos Sinos com mesa orgânica de madeira, floreira integrada e nuvens acústicas no teto"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-escritorio-piso-carpete.jpg",
+            caption: "Perspectiva do escritório com piso em carpete para absorção sonora, painel escuro com quadro, parede clara com TV e mesas orgânicas.",
+            alt: "Escritório corporativo com piso em carpete acústico, mesas orgânicas de madeira e iluminação circular em Novo Hamburgo RS"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-escritorio-panoramico.jpg",
+            caption: "Vista panorâmica do ambiente de trabalho compartilhado com nichos iluminados, mesa orgânica, espaço do café e acesso ao corredor acústico.",
+            alt: "Vista panorâmica de coworking com nichos em madeira iluminados, mesa orgânica e forro acústico no Vale dos Sinos"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-escritorio-painel-azul.jpg",
+            caption: "Painel de parede em tom azul escuro fosco com quadro decorativo ao lado da mesa orgânica com floreira central e luminárias circulares.",
+            alt: "Painel escuro fosco com quadro decorativo ao lado de mesa orgânica com vegetação em escritório corporativo em NH"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-escritorio-espaco-cafe.jpg",
+            caption: "Cantinho do café delimitado por cortina translúcida com poltrona terracota canelada e aparador com tampo de pedra.",
+            alt: "Espaço do café em coworking corporativo em NH com poltrona terracota, cortina translúcida e aparador de pedra"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-escritorio-amplo.jpg",
+            caption: "Vista ampla do escritório compartilhado com mesas orgânicas, cadeiras teladas, janelas verticais com vegetação e tratamento acústico no teto.",
+            alt: "Escritório amplo de coworking em Novo Hamburgo com mesas orgânicas, cadeiras teladas, janelas verticais e forro acústico"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-escritorio-mesa-organica.jpg",
+            caption: "Detalhe da mesa orgânica em madeira com base cilíndrica esverdeada e vaso cerâmico com planta natural no centro.",
+            alt: "Mesa orgânica de madeira com base cilíndrica e planta natural integrada em projeto de arquitetura corporativa"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-escritorio-bancada-cafe-pedra.jpg",
+            caption: "Detalhe do aparador em pedra marmorizada com estrutura metálica preta, cafeteira, xícaras e placa Teu Financeiro.",
+            alt: "Bancada de café em pedra marmorizada com estrutura metálica preta, cafeteira e xícaras em escritório corporativo"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-circulacao-painel-madeira.jpg",
+            caption: "Corredor de circulação com revestimento em madeira e fita de LED no rodapé ao lado de painel acústico ondulado verde.",
+            alt: "Circulação corporativa com painel de madeira iluminado no rodapé, vasos de plantas e revestimento acústico ondulado verde"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-circulacao-colorida.jpg",
+            caption: "Passagem entre painéis acústicos ondulados verdes com acesso ao lavabo de paredes rosa e espelhos orgânicos.",
+            alt: "Passagem com painéis acústicos ondulados verdes e vista para lavabo rosa com espelhos orgânicos em projeto comercial"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-circulacao-painel-acustico.jpg",
+            caption: "Detalhe do painel acústico ondulado em tecido verde ao longo do corredor com piso acarpetado e parede de madeira.",
+            alt: "Painel acústico ondulado verde instalado em corredor de escritório com parede de madeira e piso acarpetado"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-lavabo.jpg",
+            caption: "Lavabo monocromático em tom magenta com bancada curva em pedra escura, espelhos orgânicos suspensos e vaso com planta natural.",
+            alt: "Lavabo comercial monocromático em magenta com bancada curva de pedra escura e espelhos orgânicos em Novo Hamburgo"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-lavabo-colorido.jpg",
+            caption: "Ambiente sensorial do lavabo com paredes e teto em magenta, bancada de pedra escura, espelhos orgânicos e mesinha lateral.",
+            alt: "Lavabo colorido com paredes e teto magenta, bancada de pedra escura e espelhos orgânicos em projeto corporativo no Vale dos Sinos"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-lavabo-espelho-organico.jpg",
+            caption: "Detalhe dos espelhos orgânicos suspensos com pendentes tubulares, cortina rendada, vaso de concreto e mesinha redonda no lavabo.",
+            alt: "Espelhos orgânicos suspensos com luminárias pendentes tubulares e cortina rendada em lavabo rosa"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-coworking-lavabo-bancada-pedra.jpg",
+            caption: "Detalhe da bancada curva esculpida em pedra escura com torneira metálica, difusor de aromas e saboneteira.",
+            alt: "Detalhe de bancada curva em pedra escura com torneira metálica sobre parede magenta"
+          },
+          {
+            url: "./src/assets/images/mostra-glass-circulacao-quadro-decorativo.jpg",
+            caption: "Quadro decorativo com o significado da palavra grega Petricor fixado sobre porta de madeira com iluminação focada.",
+            alt: "Quadro decorativo Petricor em porta de madeira com iluminação focada e folhagens na área de circulação"
+          }
+        ]
+      },
+
+      {
+        category: "Corporativo",
+        title: "Espaço Imobiliária Terramar",
+        description: "Projeto de espaço corporativo para Imobiliária Terramar na Mostra Glass. Ambiente sofisticado, que traduz a marca e integra com o espaço externo.",
+        images: [
+          {
+            url: "./src/assets/images/espaco-terramar-interno-atendimento.jpg",
+            caption: "Sala de atendimento corporativo com parede em pedra natural e marcenaria sob medida em projeto de arquitetura em Novo Hamburgo.",
+            alt: "Sala de atendimento corporativa com mesa redonda, cadeiras de design ergonômico e parede revestida em pedra para projeto de arquitetura de interiores em Novo Hamburgo"
+          },
+          {
+            url: "./src/assets/images/espaco-terramar-estar.jpg",
+            caption: "Ambiente de recepção e lounge corporativo com painel acústico iluminado no teto e poltronas de design contemporâneo.",
+            alt: "Área de estar corporativa moderna com poltronas brancas de design contemporâneo, tapete geométrico azul e painel de gesso iluminado para projeto de arquitetura comercial"
+          },
+          {
+            url: "./src/assets/images/espaco-terramar-externa.jpg",
+            caption: "Projeto de paisagismo e área externa com deck de madeira natural na Mostra Glass no Vale do Sinos.",
+            alt: "Área externa de convivência com deck de madeira, paisagismo integrado e árvore central em projeto de arquitetura comercial e paisagismo moderno no Vale do Sinos"
+          }
+        ]
+      },
+
+      {
+        category: "Residencial",
+        title: "Casa Modelo",
+        description: "Estudo conceitual de uma residência contemporânea, com integração entre área social, iluminação natural e materiais acolhedores. Projeto demonstrativo para apresentação do conceito arquitetônico.",
+        images: [
+          {
+            url: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800'%3E%3Cdefs%3E%3ClinearGradient id='g' x2='0' y2='1'%3E%3Cstop stop-color='%23d9c5ae'/%3E%3Cstop offset='1' stop-color='%238c7968'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1200' height='800' fill='url(%23g)'/%3E%3Ccircle cx='950' cy='150' r='75' fill='%23f5e8c8' opacity='.8'/%3E%3Cpath d='M160 560 L600 210 L1040 560 V730 H160Z' fill='%23eee7dc'/%3E%3Cpath d='M100 570 L600 160 L1100 570' fill='none' stroke='%235b5148' stroke-width='28' stroke-linejoin='round'/%3E%3Crect x='270' y='470' width='220' height='260' fill='%238c6849'/%3E%3Crect x='650' y='440' width='250' height='170' fill='%238ab0b5' stroke='%23fff' stroke-width='14'/%3E%3Cpath d='M0 730 H1200' stroke='%235c6752' stroke-width='18'/%3E%3Ctext x='600' y='770' text-anchor='middle' font-family='Arial' font-size='30' fill='%23fff'%3EESTUDO CONCEITUAL - CASA MODELO%3C/text%3E%3C/svg%3E",
+            caption: "Imagem ilustrativa criada para representar o estudo conceitual da Casa Modelo. Substituir pela fotografia ou renderização definitiva do projeto.",
+            alt: "Ilustração conceitual de uma casa contemporânea com telhado inclinado, porta de madeira e janela ampla"
+          }
+        ]
+      }
+    ];
+
+    // 4. Carrossel automático do portfólio (um projeto avança a cada 5 segundos)
+    const projectsTrack = document.getElementById('projectsTrack');
+    const projectsCarousel = document.querySelector('.projects-carousel');
+    const projectsDataCount = projectsData.length;
+    let portfolioIndex = 0;
+    let portfolioTimer = null;
+    let portfolioPaused = false;
+
+    function createProjectCard(project, index, isClone = false) {
+      const card = document.createElement('article');
+      card.className = 'project-card';
+      card.setAttribute('role', 'button');
+      card.setAttribute('tabindex', '0');
+      card.setAttribute('aria-label', `Abrir projeto ${project.title}`);
+      card.dataset.projectIndex = String(index);
+
+      card.innerHTML = `
+        <img src="${project.images[0].url}" alt="${project.images[0].alt}" loading="lazy" decoding="async">
+        <div class="project-overlay">
+          <span class="project-tag">${project.category}</span>
+          <h3 class="project-name">${project.title}</h3>
+        </div>
+      `;
+
+      const open = () => openModal(index);
+
+      card.addEventListener('click', open);
+      card.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          open();
+        }
+      });
+
+      if (isClone) {
+        card.setAttribute('aria-hidden', 'true');
+      }
+
+      return card;
+    }
+
+    projectsData.forEach((project, index) => {
+      projectsTrack.appendChild(createProjectCard(project, index));
+    });
+
+    // Clones dos quatro primeiros itens permitem completar a sequência 5123 -> 1234 sem salto.
+    projectsData.slice(0, 4).forEach((project, index) => {
+      projectsTrack.appendChild(createProjectCard(project, index, true));
+    });
+
+    function portfolioStepSize() {
+      const firstCard = projectsTrack.querySelector('.project-card');
+
+      if (!firstCard) {
+        return 0;
+      }
+
+      const styles = window.getComputedStyle(projectsTrack);
+      return firstCard.getBoundingClientRect().width +
+        (parseFloat(styles.columnGap || styles.gap) || 0);
+    }
+
+    function movePortfolio(direction = 1) {
+      if (direction < 0 && portfolioIndex === 0) {
+        projectsTrack.style.transition = 'none';
+        portfolioIndex = projectsDataCount;
+        projectsTrack.style.transform =
+          `translateX(-${portfolioIndex * portfolioStepSize()}px)`;
+
+        requestAnimationFrame(() => {
+          projectsTrack.style.transition = '';
+          portfolioIndex = projectsDataCount - 1;
+          projectsTrack.style.transform =
+            `translateX(-${portfolioIndex * portfolioStepSize()}px)`;
+        });
+
+        return;
+      }
+
+      portfolioIndex += direction;
+
+      projectsTrack.style.transform =
+        `translateX(-${portfolioIndex * portfolioStepSize()}px)`;
+    }
+
+    projectsTrack.addEventListener('transitionend', () => {
+      if (portfolioIndex >= projectsDataCount) {
+        projectsTrack.style.transition = 'none';
+        portfolioIndex = 0;
+        projectsTrack.style.transform = 'translateX(0)';
+
+        requestAnimationFrame(() => {
+          projectsTrack.style.transition = '';
+        });
+      }
+    });
+
+    function startPortfolioTimer() {
+      clearInterval(portfolioTimer);
+
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        return;
+      }
+
+      portfolioTimer = setInterval(() => {
+        if (!portfolioPaused) {
+          movePortfolio(1);
+        }
+      }, 5000);
+    }
+
+    projectsCarousel.addEventListener('mouseenter', () => {
+      portfolioPaused = true;
+    });
+
+    projectsCarousel.addEventListener('mouseleave', () => {
+      portfolioPaused = false;
+    });
+
+    projectsCarousel.addEventListener('focusin', () => {
+      portfolioPaused = true;
+    });
+
+    projectsCarousel.addEventListener('focusout', () => {
+      portfolioPaused = false;
+    });
+
+    document.getElementById('projectsPrev').addEventListener('click', () => {
+      movePortfolio(-1);
+    });
+
+    document.getElementById('projectsNext').addEventListener('click', () => {
+      movePortfolio(1);
+    });
+
+    window.addEventListener('resize', () => {
+      projectsTrack.style.transition = 'none';
+      projectsTrack.style.transform =
+        `translateX(-${portfolioIndex * portfolioStepSize()}px)`;
+
+      requestAnimationFrame(() => {
+        projectsTrack.style.transition = '';
+      });
+    });
+
+    startPortfolioTimer();
+
+    // 5. Lógica do Modal e Carrossel de imagens
+    let currentSlideIndex = 0;
+
+    function openModal(index) {
+      currentSlideIndex = 0;
+      const project = projectsData[index];
+
+      document.getElementById('modalCategory').innerText = project.category;
+      document.getElementById('modalTitle').innerText = project.title;
+      document.getElementById('modalDescription').innerText = project.description;
+
+      const slidesContainer = document.getElementById('slidesContainer');
+      slidesContainer.innerHTML = '';
+
+      project.images.forEach((imgObj, i) => {
+        const slide = document.createElement('div');
+        slide.className = `carousel-slide ${i === 0 ? 'active' : ''}`;
+
+        slide.innerHTML = `
+          <img src="${imgObj.url}" alt="${project.title} - ${imgObj.caption}">
+          <div class="image-caption">${imgObj.caption}</div>
+        `;
+
+        slidesContainer.appendChild(slide);
+      });
+
+      const modal = document.getElementById('projectModal');
+      modal.setAttribute('aria-hidden', 'false');
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('projectModal');
+      modal.setAttribute('aria-hidden', 'true');
+      modal.classList.remove('active');
+      document.body.style.overflow = 'auto';
+    }
+
+    function changeSlide(direction) {
+      const slides = document.querySelectorAll('.carousel-slide');
+
+      if (slides.length === 0) {
+        return;
+      }
+
+      slides[currentSlideIndex].classList.remove('active');
+      currentSlideIndex += direction;
+
+      if (currentSlideIndex >= slides.length) {
+        currentSlideIndex = 0;
+      } else if (currentSlideIndex < 0) {
+        currentSlideIndex = slides.length - 1;
+      }
+
+      slides[currentSlideIndex].classList.add('active');
+    }
+
+    window.onclick = function(event) {
+      const modal = document.getElementById('projectModal');
+
+      if (event.target === modal) {
+        closeModal();
+      }
+    };
+  </script>
+
+</body>
+</html>
