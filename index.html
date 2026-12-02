@@ -363,6 +363,7 @@
       height: 100%;
       max-height: 520px;
       object-fit: cover;
+      object-position: top center;
       transition: transform 0.5s ease;
     }
 
@@ -921,7 +922,7 @@
        8. RESPONSIVIDADE
        ========================================================================== */
 
-    @media screen and (max-width: 767px) {
+@media screen and (max-width: 767px) {
       .menu-toggle {
         display: flex;
       }
@@ -981,9 +982,68 @@
       .location-wrapper {
         grid-template-columns: 1fr;
       }
+      .carousel-slide img {
+        max-height: 48vh;
+      }
+
+      .image-caption {
+        font-size: 0.68rem;
+        line-height: 1.25;
+        padding: 5px 10px;
+      }
+
+      .modal-body {
+        padding: 0.85rem 1.1rem;
+      }
+
+      .modal-category {
+        font-size: 0.7rem;
+      }
+
+      .modal-title {
+        font-size: 1.35rem;
+        margin-bottom: 0.25rem;
+      }
+
+      .modal-description {
+        font-size: 0.75rem;
+        line-height: 1.38;
+      }
     }
 
-    @media screen and (min-width: 768px) and (max-width: 1199px) {
+    /* Faixa específica de 768px a 1024px com foto ampliada e enquadramento preservado */
+    @media screen and (min-width: 768px) and (max-width: 1024px) {
+      .project-card {
+        flex-basis: calc((100% - 1.8rem) / 2);
+      }
+
+      .about-container {
+        flex-direction: column;
+        gap: 2.5rem;
+      }
+
+      .about-image-container {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 480px;
+        aspect-ratio: 4 / 5;
+      }
+
+      .about-image {
+        width: 100%;
+        height: 100%;
+        max-height: none;
+        object-fit: cover;
+        object-position: 50% 10%;
+      }
+
+      .footer-content {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Faixa acima de 1024px até 1199px mantendo a estrutura intermediária */
+    @media screen and (min-width: 1025px) and (max-width: 1199px) {
       .project-card {
         flex-basis: calc((100% - 1.8rem) / 2);
       }
@@ -1622,13 +1682,14 @@
       }
     ];
 
-    // 4. Carrossel automático do portfólio (um projeto avança a cada 5 segundos)
+ // 4. Carrossel automático do portfólio (um projeto avança a cada 5 segundos)
     const projectsTrack = document.getElementById('projectsTrack');
     const projectsCarousel = document.querySelector('.projects-carousel');
     const projectsDataCount = projectsData.length;
     let portfolioIndex = 0;
     let portfolioTimer = null;
     let portfolioPaused = false;
+    let isPortfolioTransitioning = false;
 
     function createProjectCard(project, index, isClone = false) {
       const card = document.createElement('article');
@@ -1663,14 +1724,19 @@
       return card;
     }
 
-    projectsData.forEach((project, index) => {
-      projectsTrack.appendChild(createProjectCard(project, index));
-    });
+    function buildPortfolioTrack() {
+      projectsTrack.innerHTML = '';
 
-    // Clones dos quatro primeiros itens permitem completar a sequência 5123 -> 1234 sem salto.
-    projectsData.slice(0, 4).forEach((project, index) => {
-      projectsTrack.appendChild(createProjectCard(project, index, true));
-    });
+      // Sequência original (1, 2, 3, 4, 5...)
+      projectsData.forEach((project, index) => {
+        projectsTrack.appendChild(createProjectCard(project, index, false));
+      });
+
+      // Clones de todos os itens para manter o fluxo contínuo 1234512345... sem quebra
+      projectsData.forEach((project, index) => {
+        projectsTrack.appendChild(createProjectCard(project, index, true));
+      });
+    }
 
     function portfolioStepSize() {
       const firstCard = projectsTrack.querySelector('.project-card');
@@ -1684,38 +1750,59 @@
         (parseFloat(styles.columnGap || styles.gap) || 0);
     }
 
-    function movePortfolio(direction = 1) {
-      if (direction < 0 && portfolioIndex === 0) {
+    function setPortfolioPosition(index, animate = true) {
+      if (!animate) {
         projectsTrack.style.transition = 'none';
-        portfolioIndex = projectsDataCount;
-        projectsTrack.style.transform =
-          `translateX(-${portfolioIndex * portfolioStepSize()}px)`;
-
+        projectsTrack.style.transform = `translateX(-${index * portfolioStepSize()}px)`;
+        // Força o navegador a aplicar o deslocamento sem transição antes de reativar
+        void projectsTrack.offsetHeight;
         requestAnimationFrame(() => {
           projectsTrack.style.transition = '';
-          portfolioIndex = projectsDataCount - 1;
-          projectsTrack.style.transform =
-            `translateX(-${portfolioIndex * portfolioStepSize()}px)`;
+        });
+        return;
+      }
+
+      isPortfolioTransitioning = true;
+      projectsTrack.style.transition = '';
+      projectsTrack.style.transform = `translateX(-${index * portfolioStepSize()}px)`;
+    }
+
+    function movePortfolio(direction = 1) {
+      if (projectsDataCount === 0 || isPortfolioTransitioning) {
+        return;
+      }
+
+      if (direction < 0 && portfolioIndex === 0) {
+        portfolioIndex = projectsDataCount;
+        setPortfolioPosition(portfolioIndex, false);
+
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            portfolioIndex = projectsDataCount - 1;
+            setPortfolioPosition(portfolioIndex, true);
+          });
         });
 
         return;
       }
 
       portfolioIndex += direction;
-
-      projectsTrack.style.transform =
-        `translateX(-${portfolioIndex * portfolioStepSize()}px)`;
+      setPortfolioPosition(portfolioIndex, true);
     }
 
-    projectsTrack.addEventListener('transitionend', () => {
-      if (portfolioIndex >= projectsDataCount) {
-        projectsTrack.style.transition = 'none';
-        portfolioIndex = 0;
-        projectsTrack.style.transform = 'translateX(0)';
+    projectsTrack.addEventListener('transitionend', (event) => {
+      if (event.target !== projectsTrack || event.propertyName !== 'transform') {
+        return;
+      }
 
-        requestAnimationFrame(() => {
-          projectsTrack.style.transition = '';
-        });
+      isPortfolioTransitioning = false;
+
+      if (portfolioIndex >= projectsDataCount) {
+        portfolioIndex = portfolioIndex % projectsDataCount;
+        setPortfolioPosition(portfolioIndex, false);
+      } else if (portfolioIndex < 0) {
+        portfolioIndex = projectsDataCount - 1;
+        setPortfolioPosition(portfolioIndex, false);
       }
     });
 
@@ -1727,11 +1814,13 @@
       }
 
       portfolioTimer = setInterval(() => {
-        if (!portfolioPaused) {
+        if (!portfolioPaused && !document.hidden) {
           movePortfolio(1);
         }
       }, 5000);
     }
+
+    buildPortfolioTrack();
 
     projectsCarousel.addEventListener('mouseenter', () => {
       portfolioPaused = true;
@@ -1758,13 +1847,8 @@
     });
 
     window.addEventListener('resize', () => {
-      projectsTrack.style.transition = 'none';
-      projectsTrack.style.transform =
-        `translateX(-${portfolioIndex * portfolioStepSize()}px)`;
-
-      requestAnimationFrame(() => {
-        projectsTrack.style.transition = '';
-      });
+      isPortfolioTransitioning = false;
+      setPortfolioPosition(portfolioIndex, false);
     });
 
     startPortfolioTimer();
